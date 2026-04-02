@@ -1,0 +1,57 @@
+.html{
+    width: 100%;
+    height: 100vh;
+    border: 2px solid black;
+}
+.style{
+    width: 100%;
+    height: 5vh;
+    border: 2px solid blue;
+    display: flex;
+}
+*{
+    padding: 0;
+    margin: 0;
+}
+.margin{
+    width: 100%;
+    height: 2,5vh;
+    background-color: aqua;
+    border: 2px solid brown;
+    text-align: center;
+}
+.speal1{
+    width: 50%;
+    height: 5vh;
+    border: 2px solid rgb(210, 162, 210);
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+.speal2 button{
+    width: 20%;
+    background-color: blue;
+    color:white;
+    border-radius: 10px;
+}
+.speal2{
+   width: 50%;
+    height: 5vh;
+    border: 2px solid purple;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+.gible1{
+    width: 100%;
+    height: 91vh;
+    border: 2px solid salmon;
+    display: flex;
+    justify-content: center;
+}
+.gible2{
+    width: 50%;
+    height: 91vh;
+    border: 2px solid yellow;
+    text-align: center;
+}
